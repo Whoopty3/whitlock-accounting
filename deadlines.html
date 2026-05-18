@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deadlines | Whitlock Accounting</title>
+    <meta name="description" content="Track accounting and tax preparation paperwork with Whitlock Accounting." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-scrolled="false">
+      <a class="brand" href="index.html" aria-label="Whitlock Accounting home">
+        <span class="brand-mark" aria-hidden="true">WA</span>
+        <span>
+          <strong>Whitlock</strong>
+          <small>Accounting</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="services.html">Services</a>
+        <a href="estimate.html">Estimate</a>
+        <a href="deadlines.html" aria-current="page">Deadlines</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Deadline helper</p>
+        <h1>Track the paperwork before filing week</h1>
+        <p>Use this checklist to see how close your tax prep package is to review-ready.</p>
+      </section>
+
+      <section class="section deadlines-section">
+        <div class="deadline-layout">
+          <div class="checklist" aria-label="Tax preparation checklist">
+            <label><input type="checkbox" /> Prior-year return uploaded</label>
+            <label><input type="checkbox" /> W-2, 1099, and K-1 forms gathered</label>
+            <label><input type="checkbox" /> Business mileage and home office notes added</label>
+            <label><input type="checkbox" /> Bank and credit card statements reconciled</label>
+            <label><input type="checkbox" /> Estimated tax payments confirmed</label>
+          </div>
+          <div class="progress-card">
+            <div class="progress-ring" style="--progress: 0">
+              <span id="progress-value">0%</span>
+            </div>
+            <p id="progress-message">Start with last year's return so the team can spot changes quickly.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Whitlock Accounting</span>
+      <span>Fictional demo website</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

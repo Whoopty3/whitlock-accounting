@@ -1,0 +1,9 @@
+{
+  "name": "whitlock-accounting-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive website and backend server for Whitlock Accounting.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

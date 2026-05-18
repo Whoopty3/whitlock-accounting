@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estimate | Whitlock Accounting</title>
+    <meta name="description" content="Build an interactive accounting estimate with Whitlock Accounting." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-scrolled="false">
+      <a class="brand" href="index.html" aria-label="Whitlock Accounting home">
+        <span class="brand-mark" aria-hidden="true">WA</span>
+        <span>
+          <strong>Whitlock</strong>
+          <small>Accounting</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="services.html">Services</a>
+        <a href="estimate.html" aria-current="page">Estimate</a>
+        <a href="deadlines.html">Deadlines</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Interactive estimate</p>
+        <h1>Build a monthly starting point</h1>
+        <p>
+          Adjust the controls to see how scope changes the range. Final pricing depends on cleanup,
+          software, and filing complexity.
+        </p>
+      </section>
+
+      <section class="section estimator-section">
+        <div class="estimator">
+          <form class="estimate-form" aria-label="Accounting fee estimate form">
+            <label>
+              Business type
+              <select id="business-type">
+                <option value="solo">Solo operator</option>
+                <option value="service">Service business</option>
+                <option value="retail">Retail or inventory</option>
+                <option value="multi">Multi-entity</option>
+              </select>
+            </label>
+            <label>
+              Monthly transactions
+              <input id="transactions" type="range" min="25" max="600" value="160" step="5" />
+              <span><output id="transactions-output">160</output> transactions</span>
+            </label>
+            <label>
+              Employees or contractors
+              <input id="people" type="range" min="0" max="40" value="6" step="1" />
+              <span><output id="people-output">6</output> people</span>
+            </label>
+            <fieldset>
+              <legend>Include</legend>
+              <label class="check-row">
+                <input type="checkbox" value="tax" checked />
+                Tax planning
+              </label>
+              <label class="check-row">
+                <input type="checkbox" value="payroll" />
+                Payroll review
+              </label>
+              <label class="check-row">
+                <input type="checkbox" value="cleanup" />
+                Catch-up cleanup
+              </label>
+            </fieldset>
+          </form>
+          <div class="estimate-result" aria-live="polite">
+            <span>Estimated monthly range</span>
+            <strong id="estimate-total">$425 - $575</strong>
+            <p id="estimate-note">A steady monthly bookkeeping engagement with light advisory support.</p>
+            <a class="button primary" id="estimate-cta" href="contact.html">Use this for my consultation</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Whitlock Accounting</span>
+      <span>Fictional demo website</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

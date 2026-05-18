@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whitlock Accounting</title>
+    <meta
+      name="description"
+      content="An interactive website for Whitlock Accounting, a small accounting firm serving individuals and local businesses."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-scrolled="false">
+      <a class="brand" href="index.html" aria-label="Whitlock Accounting home">
+        <span class="brand-mark" aria-hidden="true">WA</span>
+        <span>
+          <strong>Whitlock</strong>
+          <small>Accounting</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="services.html">Services</a>
+        <a href="estimate.html">Estimate</a>
+        <a href="deadlines.html">Deadlines</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Whitlock Accounting introduction">
+        <canvas id="ledger-canvas" aria-hidden="true"></canvas>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Tax, bookkeeping, and advisory for small teams</p>
+          <h1>Whitlock Accounting</h1>
+          <p class="hero-copy">
+            Calm books, timely filings, and practical guidance for owners who would rather spend
+            less time untangling spreadsheets.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="estimate.html">Get a quick estimate</a>
+            <a class="button secondary" href="contact.html">Book a consultation</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Current firm snapshot">
+          <div>
+            <span>Avg. response</span>
+            <strong>1 business day</strong>
+          </div>
+          <div>
+            <span>Monthly close</span>
+            <strong>By the 10th</strong>
+          </div>
+          <div>
+            <span>Client focus</span>
+            <strong>Local businesses</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section intro-band" aria-label="Firm highlights">
+        <div class="metric">
+          <strong>142</strong>
+          <span>active households and businesses</span>
+        </div>
+        <div class="metric">
+          <strong>98%</strong>
+          <span>documents reviewed before filing</span>
+        </div>
+        <div class="metric">
+          <strong>3</strong>
+          <span>simple engagement levels</span>
+        </div>
+      </section>
+
+      <section class="section faq-section">
+        <div class="section-heading compact">
+          <p class="eyebrow">Common questions</p>
+          <h2>What clients usually ask first</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Can you work with my current bookkeeping software?</summary>
+            <p>Yes. The firm can support QuickBooks Online, Xero, Wave exports, and spreadsheet-based cleanup projects.</p>
+          </details>
+          <details>
+            <summary>Do you take one-time tax clients?</summary>
+            <p>Yes, with priority given to returning clients and businesses that also need planning or bookkeeping support.</p>
+          </details>
+          <details>
+            <summary>How soon can a new business get started?</summary>
+            <p>Most monthly engagements begin with a discovery call, file access, and a first cleanup review within one week.</p>
+          </details>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <span>Whitlock Accounting</span>
+      <span>Fictional demo website</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Whitlock Accounting</title>
+    <meta name="description" content="Book a consultation with Whitlock Accounting." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-scrolled="false">
+      <a class="brand" href="index.html" aria-label="Whitlock Accounting home">
+        <span class="brand-mark" aria-hidden="true">WA</span>
+        <span>
+          <strong>Whitlock</strong>
+          <small>Accounting</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="services.html">Services</a>
+        <a href="estimate.html">Estimate</a>
+        <a href="deadlines.html">Deadlines</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Contact</p>
+        <h1>Book a 20-minute fit call</h1>
+        <p>Share what you need handled and the site will prepare a consultation summary.</p>
+      </section>
+
+      <section class="section contact-section">
+        <div class="contact-copy">
+          <p class="eyebrow">Consultation request</p>
+          <h2>Tell us what is changing</h2>
+          <p>
+            The form creates a short summary with your selected service and estimate context when
+            available.
+          </p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Main need
+            <select name="need">
+              <option>Monthly bookkeeping</option>
+              <option>Tax preparation</option>
+              <option>Payroll and contractors</option>
+              <option>Quarterly planning</option>
+            </select>
+          </label>
+          <label>
+            Notes
+            <textarea name="notes" rows="4" placeholder="Tell us what is messy, urgent, or changing."></textarea>
+          </label>
+          <button class="button primary" type="submit">Prepare request</button>
+        </form>
+      </section>
+    </main>
+
+    <dialog id="summary-dialog">
+      <div class="dialog-content">
+        <button class="dialog-close" type="button" aria-label="Close dialog">x</button>
+        <p class="eyebrow">Consultation summary</p>
+        <h2>Ready to send</h2>
+        <p id="summary-text"></p>
+        <button class="button primary" type="button" id="copy-summary">Copy summary</button>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <span>Whitlock Accounting</span>
+      <span>Fictional demo website</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

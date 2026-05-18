@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services | Whitlock Accounting</title>
+    <meta name="description" content="Explore accounting services from Whitlock Accounting." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-scrolled="false">
+      <a class="brand" href="index.html" aria-label="Whitlock Accounting home">
+        <span class="brand-mark" aria-hidden="true">WA</span>
+        <span>
+          <strong>Whitlock</strong>
+          <small>Accounting</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="estimate.html">Estimate</a>
+        <a href="deadlines.html">Deadlines</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Services</p>
+        <h1>Pick the accounting work you need handled</h1>
+        <p>Filter the firm’s core services and start an estimate from the option that fits best.</p>
+      </section>
+
+      <section class="section services-section">
+        <div class="filter-bar" role="tablist" aria-label="Service filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="business">Business</button>
+          <button class="filter-button" type="button" data-filter="individual">Individual</button>
+          <button class="filter-button" type="button" data-filter="advisory">Advisory</button>
+        </div>
+        <div class="service-grid">
+          <article class="service-card" data-category="business">
+            <span class="card-icon" aria-hidden="true">01</span>
+            <h3>Monthly Bookkeeping</h3>
+            <p>Bank feeds, reconciliations, categorization, and month-end reports with notes.</p>
+            <button class="link-button" type="button" data-service="Monthly Bookkeeping">Build estimate</button>
+          </article>
+          <article class="service-card" data-category="business">
+            <span class="card-icon" aria-hidden="true">02</span>
+            <h3>Payroll Coordination</h3>
+            <p>Payroll calendar support, contractor tracking, and payroll report review.</p>
+            <button class="link-button" type="button" data-service="Payroll Coordination">Build estimate</button>
+          </article>
+          <article class="service-card" data-category="individual">
+            <span class="card-icon" aria-hidden="true">03</span>
+            <h3>Tax Preparation</h3>
+            <p>Individual, self-employed, and small business returns prepared with document review.</p>
+            <button class="link-button" type="button" data-service="Tax Preparation">Build estimate</button>
+          </article>
+          <article class="service-card" data-category="advisory">
+            <span class="card-icon" aria-hidden="true">04</span>
+            <h3>Quarterly Planning</h3>
+            <p>Tax projections, cash-flow checkups, and plain-language next steps each quarter.</p>
+            <button class="link-button" type="button" data-service="Quarterly Planning">Build estimate</button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Whitlock Accounting</span>
+      <span>Fictional demo website</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
